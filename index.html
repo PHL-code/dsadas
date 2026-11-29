@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LTA 6</title>
+<link rel="stylesheet" href="style.css">
+<div id="wrap">
+<canvas id="c3"></canvas>
+<canvas id="c"></canvas>
+<div class="hud" id="stat"></div>
+<div class="hud" id="job"></div>
+<div class="hud" id="msg" hidden></div>
+<div class="hud" id="hint" hidden></div>
+<div id="tools"><button id="helpBtn">? Hướng dẫn</button><button id="mute">Âm: bật</button><button id="sky">Trời: tự động</button><button id="view">Góc nhìn: sau lưng</button></div>
+<div id="pad">
+ <div><span></span><button data-k="up" aria-label="Tiến">▲<small>W</small></button><span></span><button data-k="left" aria-label="Trái">◀<small>A</small></button><button data-k="down" aria-label="Lùi">▼<small>S</small></button><button data-k="right" aria-label="Phải">▶<small>D</small></button></div>
+ <div style="grid-template-columns:repeat(3,56px)"><button data-k="use">Xe<small>E</small></button><button data-k="brake">Phanh<small>Cách</small></button><button data-k="run">Chạy<small>Shift</small></button><button data-k="jump">Nhảy<small>J</small></button><button data-k="wave">Vẫy<small>V</small></button><button data-k="dance">Múa<small>B</small></button><button data-k="fire">Bắn<small>F</small></button><button data-k="shop">Mua<small>Q</small></button></div>
+</div>
+<div id="shop" hidden><section><h2>Tiệm Súng</h2><p id="wallet"></p><div id="items"></div><button id="leave">Rời tiệm (Q)</button></section></div>
+<div id="help" hidden><section>
+ <h2>Hướng dẫn</h2>
+ <table>
+  <tr><td>▲ ▼ hoặc W S</td><td>Tiến, lùi</td></tr>
+  <tr><td>◀ ▶ hoặc A D</td><td>Rẽ trái, phải</td></tr>
+  <tr><td>Xe (E)</td><td>Lên xe khi đứng gần, xuống xe khi chạy chậm</td></tr>
+  <tr><td>Phanh (phím cách)</td><td>Dừng xe nhanh</td></tr>
+  <tr><td>Chạy (giữ Shift)</td><td>Chạy bộ, giữ cùng nút tiến</td></tr>
+  <tr><td>Nhảy (J), Vẫy (V)</td><td>Chỉ khi đi bộ</td></tr>
+  <tr><td>Múa (B)</td><td>Bấm để bắt đầu hoặc dừng. Người gần đó sẽ múa theo</td></tr>
+  <tr><td>Góc nhìn (C)</td><td>Đổi giữa sau lưng, nhìn gần, nhìn mặt trước nhân vật</td></tr>
+  <tr><td>Trời (N)</td><td>Đổi giữa tự động, buổi sáng, buổi tối</td></tr>
+  <tr><td>Cảnh sát đi bộ</td><td>Bị truy nã thì họ đuổi theo. Bấm Shift để chạy thoát</td></tr>
+  <tr><td>Giao hàng</td><td>Đến cột sáng vàng lấy hàng, giao ở cột đỏ trước khi hết giờ</td></tr>
+  <tr><td>Truy nã</td><td>Tránh xa cảnh sát vài giây để được xóa</td></tr>
+  <tr><td>Bị chĩa súng</td><td>Đứng yên 4 giây là đầu hàng, mất 30% tiền. Bỏ chạy sẽ bị bắn</td></tr>
+  <tr><td>Mua (Q)</td><td>Đứng ở vòng xanh trước Tiệm Súng gần nơi xuất phát</td></tr>
+  <tr><td>Bắn (F)</td><td>Khi đi bộ và đã mua súng</td></tr>
+ </table>
+ <button id="close">Đóng (H)</button>
+</section></div>
+<div id="start">
+ <h1>LTA 6</h1>
+ <p>Giao hàng khắp thành phố để kiếm tiền. Đâm người hoặc xe cảnh sát sẽ bị truy nã.</p>
+ <p>WASD hoặc phím mũi tên: di chuyển, lái xe<br>E: lên/xuống xe · Phím cách: phanh<br>Shift: chạy · J: nhảy · V: vẫy tay<br>Điện thoại: dùng nút trên màn hình</p>
+ <button id="go">Bắt đầu chơi</button>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/human-core.js"></script>
+<script src="js/human-body.js"></script>
+<script src="js/map.js"></script>
+<script src="js/game.js"></script>
+<script src="js/city.js"></script>
+<script src="js/vehicles.js"></script>
+<script src="js/people.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
